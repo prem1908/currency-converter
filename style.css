@@ -1,0 +1,127 @@
+* {
+        margin: 0%;
+        padding: 0%;
+        box-sizing: border-box;
+        font-family: sans-serif;
+    }
+
+    #main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: #003459;
+        width: 100%;
+        height: 100vh;
+        padding: 20px;
+    }
+
+    h1 {
+        margin-bottom: 5vh;
+        font-size: 2.5rem;
+        text-align: center;
+        color: white;
+        font-weight: bolder;
+    }
+
+    #work-field {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border: 3px solid rgb(255, 255, 255);
+        padding: 40px 20px;
+        width: 100%;
+        max-width: 600px;
+        border-radius: 60px;
+        background-color: #00a8e8;
+        box-shadow: 8px 7px;
+    }
+
+    #input-fields {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        /* border: 3px solid white; */
+        border-radius: 40px;
+        justify-content: center;
+        align-items: center;
+        padding: 30px 10px;
+        gap: 20px;
+    }
+
+    #select-country, #enter-money {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        gap: 15px;
+    }
+
+    #select-country p, #enter-money p:not(#answer) {
+        font-size: 1.2rem;
+    }
+
+    input, select, #answer {
+        border: 3px solid white;
+        border-radius: 15px;
+        padding: 10px;
+        height: 45px;
+        width: 180px;
+        font-size: 1rem;
+        background-color: white;
+    }
+
+    #answer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    #current-price {
+        display: flex;
+        border: 3px solid #679436;
+        width: 60%;
+        height: 45px;
+        justify-content: center;
+        align-items: center;
+        margin-top: 25px;
+        margin-bottom: 15px;
+        border-radius: 100px;
+        background-color: white;
+        font-weight: bold;
+    }
+
+    #but-action {
+        display: flex;
+        width: 50%;
+        height: 45px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    button {
+        width: 100%;
+        height: 100%;
+        border: 3px solid #679436;
+        border-radius: 20px;
+        box-shadow: 4px 4px 0px black;
+        background-color: white;
+        font-size: 1.1rem;
+        font-weight: bold;
+        cursor: pointer;
+        transition: transform 0.1s, box-shadow 0.1s;
+    }
+
+    button:hover{
+        box-shadow: 2px 2px 0px rgb(0, 0, 0);
+    }
+
+    button:active {
+        transform: translate(2px, 2px);
+        box-shadow: 2px 2px 0px black;
+    }
